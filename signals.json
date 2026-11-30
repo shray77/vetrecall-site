@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-11-30T12:20:53.711Z",
+  "generated_at": "2026-11-30T16:20:52.976Z",
   "items": [
+    {
+      "fingerprint": "ad34f0d69c34739751f86e3ad5355a53c193453a",
+      "signal_type": "outbreak",
+      "matched": "[\"птичий грипп\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "В Канаде массовая гибель кур привела к разбирательству с государственным ведомством",
+      "url": "https://vancouverok.com/news/v-kanade-massovaya-gibel-kur-privela-k-razbiratelstvu-s-gosudarstvennym-vedomstvom/",
+      "summary": "Жительница Милтона в Онтарио Карин Томоски утверждает, что Канадское агентство по инспекции пищевых продуктов (CFIA) дважды отказалось проверять ее домашнюю птицу на птичий грипп, несмотря на то, что ...",
+      "published_at": "2026-11-29T17:39:00.000Z",
+      "created_at": "2026-11-30 16:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "99a7b9c74562382ac3fe51481a1e64f1480c02dd",
       "signal_type": "outbreak",
@@ -2140,29 +2163,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "пензенская область",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "28a15b39825161ba9b0369baaf1771cf33be0c73",
-      "signal_type": "outbreak",
-      "matched": "[\"птичий грипп\"]",
-      "source_id": "bing-outbreak-other",
-      "title": "Птичий грипп H5N1 угрожает грифам: ученые предложили пять мер защиты",
-      "url": "https://www.gismeteo.ru/news/animals/ptichij-gripp-h5n1-ugrozhaet-grifam-uchenye-predlozhili-pjat-mer-zashhity/",
-      "summary": "Птичий грипп H5N1 может привести к массовой гибели грифов, которые играют важную роль в защите экосистем от распространения инфекций.",
-      "published_at": "2026-10-29T19:29:00.000Z",
-      "created_at": "2026-10-30 16:20:52",
-      "verdict": "noise",
-      "ai_summary": null,
-      "product": null,
-      "series": null,
-      "region": null,
-      "disease": "Птичий грипп H5N1",
-      "order_no": null,
-      "ai_at": "2026-10-30 16:20:56",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": null,
       "dup_count": 1
     }
   ]
