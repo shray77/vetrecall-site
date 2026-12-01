@@ -1,6 +1,6 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-01T10:20:52.082Z",
+  "generated_at": "2026-12-01T18:20:52.760Z",
   "items": [
     {
       "fingerprint": "742bdc6d9a8334f09ecc32300f05adbc2bb136fa",
@@ -1260,6 +1260,29 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "1a1dbd81247ce7bf44e189a57c649357b95927d0",
+      "signal_type": "recall",
+      "matched": "[\"фальсифиц\"]",
+      "source_id": "bing-recall-fals",
+      "title": "Поставщик привозил в учреждения Тульской области фальсифицированный сыр",
+      "url": "https://tulapressa.ru/2026/11/postavshhik-privozil-v-uchrezhdeniya-tulskoj-oblasti-falsificirovannyj-syr/",
+      "summary": "В октябре 2026 года Управление Россельхознадзора проверило продукцию у поставщика в ...",
+      "published_at": "2026-11-17T03:15:00.000Z",
+      "created_at": "2026-12-01 18:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
       "fingerprint": "ac26030057df34767d8506d8fb151c4c13d585e8",
       "signal_type": "outbreak",
       "matched": "[\"высокопатогенн\",\"вспышк\"]",
@@ -2140,29 +2163,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "калужская область",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "b029591a665af4056dbeeacb9e94b02d075b0f57",
-      "signal_type": "outbreak",
-      "matched": "[\"птичий грипп\"]",
-      "source_id": "bing-outbreak-other",
-      "title": "Птичий грипп стучит в стекло: когда ждать новую пандемию",
-      "url": "https://www.mk.ru/social/2026/11/02/ptichiy-gripp-stuchit-v-steklo-kogda-zhdat-novuyu-pandemiyu.html",
-      "summary": "Птичий грипп H5N1 уже давно причислили к потенциально способным вызвать новую пандемию. Пока официально подтвержденных случаев передачи вируса от человека к человеку не зарегистрировано, однако в посл ...",
-      "published_at": "2026-11-02T05:29:00.000Z",
-      "created_at": "2026-11-02 18:20:52",
-      "verdict": "noise",
-      "ai_summary": "Птичий грипп H5N1 уже давно причислили к потенциально способным вызвать новую пандемию.",
-      "product": null,
-      "series": null,
-      "region": null,
-      "disease": null,
-      "order_no": null,
-      "ai_at": "2026-11-02 18:20:56",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": null,
       "dup_count": 1
     }
   ]
