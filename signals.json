@@ -1,6 +1,6 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-01T18:20:52.760Z",
+  "generated_at": "2026-12-02T02:20:52.156Z",
   "items": [
     {
       "fingerprint": "742bdc6d9a8334f09ecc32300f05adbc2bb136fa",
@@ -1183,6 +1183,29 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "cf105e56facf3d8f2c5f8d262a6464868ee33f44",
+      "signal_type": "recall",
+      "matched": "[\"фальсифиц\"]",
+      "source_id": "bing-recall-fals",
+      "title": "В Тульской области выявили фальсифицированный сыр \"Российский\"",
+      "url": "https://woman.rambler.ru/cooking/57434593-v-tulskoy-oblasti-vyyavili-falsifitsirovannyy-syr-rossiyskiy/",
+      "summary": "В Тульской области у поставщика продуктов для социальных учреждений выявили фальсифицированный сыр &#171;Российский&#187;. Об этом сообщили в региональной пресс-службе Россельхознадзора.",
+      "published_at": "2026-11-17T13:30:00.000Z",
+      "created_at": "2026-12-02 02:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
       "fingerprint": "7f13688cbaec987230b8142bfb47d15441f58641",
       "signal_type": "outbreak",
       "matched": "[\"ачс\",\"вспышк\"]",
@@ -2140,29 +2163,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "4a8199209b7dc7a2d51235593a7e62845b1f262a",
-      "signal_type": "recall",
-      "matched": "[\"приостанов\"]",
-      "source_id": "fsvps-news",
-      "title": "По материалам Россельхознадзора судом повторно приостановлена деятельность пункта по убою свиней в Калужской области",
-      "url": "https://fsvps.gov.ru/news/po-materialam-rosselhoznadzora-sudom-povtorno-priostanovlena-deyatelnost-punkta-po-uboyu-svinej-v-kaluzhskoj-oblasti/",
-      "summary": "В Калужской области по решению суда повторно установлен временный запрет деятельности пункта по убою животных и производству продукции животного происхождения, принадлежащего ИП Робакидзе Т.З. Поводом послужили многочисленные нарушения ветеринарного законодательства, выявленные в ходе плановой проверки Управления Россельхознадзора по Брянской, Смоленской и Калужской областям еще в июле 2026 года. Так, предприниматель осуществлял убой животных, ввезенных [&#8230;]",
-      "published_at": "2026-11-03T06:27:25Z",
-      "created_at": "2026-11-03 08:20:52",
-      "verdict": "confirmed",
-      "ai_summary": "В Калужской области по решению суда повторно установлен временный запрет деятельности пункта по убою животных и производству продукции животного происхождения",
-      "product": null,
-      "series": null,
-      "region": "Калужская область",
-      "disease": null,
-      "order_no": null,
-      "ai_at": "2026-11-03 08:20:57",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "калужская область",
       "dup_count": 1
     }
   ]
