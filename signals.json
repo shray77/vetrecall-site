@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-02T10:20:52.213Z",
+  "generated_at": "2026-12-02T16:20:52.333Z",
   "items": [
+    {
+      "fingerprint": "df40b1226811338b5cd1969fa089cb8085766833",
+      "signal_type": "outbreak",
+      "matched": "[\"бешенств\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "В Молдове выявили 7 очагов бешенства животных: четыре из них — на севере страны",
+      "url": "https://esp.md/ru/sobytiya/2026/12/02/v-moldove-vyyavili-7-ochagov-beshenstva-zhivotnyh-chetyre-iz-nih-na-severe",
+      "summary": "В Молдове выявили 7 очагов бешенства и 3 очага африканской чумы свиней. Где зарегистрировали заболевания и какие меры профилактики рекомендует ANSA.",
+      "published_at": "2026-12-01T18:51:00.000Z",
+      "created_at": "2026-12-02 16:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "9945fceedc8f7326bfad51ff849046d52c2b7ad7",
       "signal_type": "outbreak",
@@ -1229,6 +1252,29 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "0afb6cb5b2bdfe4bea922a65e8f82db152155c56",
+      "signal_type": "outbreak",
+      "matched": "[\"ачс\"]",
+      "source_id": "bing-outbreak-achs",
+      "title": "В 2026 году в Эстонии удалось предотвратить проникновение АЧС на свинофермы",
+      "url": "https://rus.err.ee/1610199353/v-2026-godu-v-jestonii-udalos-predotvratit-proniknovenie-achs-na-svinofermy",
+      "summary": "С начала 2026 года в Эстонии не было ни одного случая обнаружения вируса Африканской чумы свиней (АЧС) на свинофермах, несмотря на его широкое ...",
+      "published_at": "2026-11-17T20:41:00.000Z",
+      "created_at": "2026-12-02 16:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
       "fingerprint": "d678d49184cec7ae23f557060332bd4a6be07ffe",
       "signal_type": "outbreak",
       "matched": "[\"грипп птиц\"]",
@@ -2086,15 +2132,7 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Монголия закупила в РФ более 3 млн доз вакцины от ящура двух видов",
-          "url": "https://kvedomosti.ru/?p=1222949",
-          "source_id": "bing-outbreak-other",
-          "published_at": "2026-11-04T19:21:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "a0cf5ba2067bdeee753b716f57fc62d73637f27d",
@@ -2140,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "тюменская область",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "b71385b24c302a993a22189540e3bbcc5012aeb3",
-      "signal_type": "outbreak",
-      "matched": "[\"брак\"]",
-      "source_id": "bing-recall-series",
-      "title": "Россельхознадзор забраковал 19 тонн импортных томатов, поступивших в Россию через ...",
-      "url": "https://kubnews.ru/obshchestvo/2026/11/05/rosselkhoznadzor-zabrakoval-19-tonn-importnykh-tomatov-postupivshikh-v-rossiyu-cherez-krasnodarskiy-/",
-      "summary": "Партия свежих томатов, поступившая из Казахстана, оказалась заражена вирусом коричневой морщинистости плодов. Сотрудники Южного ...",
-      "published_at": "2026-11-05T02:52:00.000Z",
-      "created_at": "2026-11-19 18:20:52",
-      "verdict": "confirmed",
-      "ai_summary": "Партия свежих томатов, поступившая из Казахстана, оказалась заражена вирусом коричневой морщинистости плодов.",
-      "product": null,
-      "series": null,
-      "region": null,
-      "disease": "коричневой морщинистости плодов",
-      "order_no": null,
-      "ai_at": "2026-11-19 18:20:57",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": null,
       "dup_count": 1
     }
   ]
