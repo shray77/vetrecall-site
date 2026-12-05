@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-05T14:20:52.527Z",
+  "generated_at": "2026-12-05T18:20:52.721Z",
   "items": [
+    {
+      "fingerprint": "a634a16e40c654422d56451ce10665d4352a0f05",
+      "signal_type": "outbreak",
+      "matched": "[\"птичий грипп\",\"высокопатогенн\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "В Эстонии возрос риск заражения домашней птицы птичьим гриппом",
+      "url": "https://www.mke.ee/sobytiya/v-estonii-vozros-risk-zarazheniya-domashnej-pticzy-ptichim-grippom/",
+      "summary": "За последние недели в Эстонии высокопатогенный птичий грипп был выявлен уже у 18 диких птиц. Поскольку вирус активно распространяется в различных регионах страны, риск заражения домашней птицы также з ...",
+      "published_at": "2026-12-04T09:51:00.000Z",
+      "created_at": "2026-12-05 18:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "dd74861df61fad5a1e3a11eff5f5cd593ffeae49",
       "signal_type": "recall",
@@ -2155,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "ивановская область",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "4ed33edbba6d2421abdddb00c4a72e11828a8751",
-      "signal_type": "outbreak",
-      "matched": "[\"птичий грипп\"]",
-      "source_id": "bing-outbreak-other",
-      "title": "Суд оштрафовал жительницу Удмуртии за распространение птичьего гриппа в четырех регионах",
-      "url": "https://gorodglazov.com/udmurtia/45599",
-      "summary": "Суд оштрафовал жительницу Можгинского района Удмуртии на 40 тысяч рублей: она продавала птиц без ветеринарных документов, и птичий грипп выявили в четырех регионах.",
-      "published_at": "2026-11-06T11:15:00.000Z",
-      "created_at": "2026-11-06 22:20:52",
-      "verdict": "probable",
-      "ai_summary": "Суд оштрафовал жительницу Удмуртии за распространение птичьего гриппа в четырех регионах",
-      "product": null,
-      "series": null,
-      "region": null,
-      "disease": "птичьий грипп",
-      "order_no": null,
-      "ai_at": "2026-11-06 22:20:57",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": null,
       "dup_count": 1
     }
   ]
