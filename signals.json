@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-05T08:20:51.806Z",
+  "generated_at": "2026-12-05T14:20:52.527Z",
   "items": [
+    {
+      "fingerprint": "dd74861df61fad5a1e3a11eff5f5cd593ffeae49",
+      "signal_type": "recall",
+      "matched": "[\"уничтож\"]",
+      "source_id": "bing-outbreak-achs",
+      "title": "В Литве из-за вспышки африканской чумы свиней уничтожены 26 тыс. животных",
+      "url": "https://belta.by/printv/world/view/v-litve-iz-za-vspyshki-afrikanskoj-chumy-svinej-unichtozheny-26-tys-zhivotnyh-813974-2026/",
+      "summary": "4 декабря, Минск /Корр. БЕЛТА/. После вспышки африканской чумы свиней (АЧС) на комплексе \"Беконас ЛТ\" в Кедайнском районе все содержащиеся на ферме 26 тыс. животных были уничтожены. Об этом пишет лито ...",
+      "published_at": "2026-12-04T02:16:00.000Z",
+      "created_at": "2026-12-05 14:20:52",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "4cee3c3ccd8e573eee60e19071fa8dcba8955e1b",
       "signal_type": "outbreak",
@@ -2155,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "0c4ca99c8a3df2aa2347db0fc5d2711666485b8b",
-      "signal_type": "outbreak",
-      "matched": "[\"птичий грипп\"]",
-      "source_id": "bing-outbreak-other",
-      "title": "В Германии у границы с Польшей у дикой гусыни выявили птичий грипп — RMF24",
-      "url": "https://ua.news/ru/dovkolo-svitu/u-nimechchini-bilia-kordonu-z-polshcheiu-u-dikoyi-guski-viiavili-ptashinii-grip-rmf24",
-      "summary": "Птичий грипп выявили у дикой гусыни у границы Германии с Польшей, а очаги H5N1 подтвердили на фермах индеек в нескольких немецких землях.",
-      "published_at": "2026-11-06T10:08:00.000Z",
-      "created_at": "2026-11-08 14:20:52",
-      "verdict": "noise",
-      "ai_summary": "В Германии у дикой гусыни выявили птичий грипп",
-      "product": null,
-      "series": null,
-      "region": "Германия",
-      "disease": "птичий грипп (H5N1)",
-      "order_no": null,
-      "ai_at": "2026-11-08 14:21:02",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "германия",
       "dup_count": 1
     }
   ]
