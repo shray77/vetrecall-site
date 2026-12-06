@@ -1,6 +1,6 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-05T18:20:52.721Z",
+  "generated_at": "2026-12-06T02:20:52.041Z",
   "items": [
     {
       "fingerprint": "a634a16e40c654422d56451ce10665d4352a0f05",
@@ -1344,6 +1344,29 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "5eb9e3b413303671e5ebb52d0029599692a7a2ed",
+      "signal_type": "outbreak",
+      "matched": "[\"ачс\",\"вспышк\"]",
+      "source_id": "bing-outbreak-achs",
+      "title": "Первая вспышка АЧС в этом году произошла на ферме в Литве",
+      "url": "https://vetandlife.ru/epizootic-situation/pervaya-vspyshka-achs-v-etom-godu-proizoshla-na-ferme-v-litve/",
+      "summary": "По данным ведомства, это первая вспышка африканской чумы свиней, выявленная в этом году в Литве на свиноводческом комплексе. Всего в комплексе Bekonas LT содержится около 26 тыс. свиней. Вокруг ...",
+      "published_at": "2026-11-18T04:20:00.000Z",
+      "created_at": "2026-12-06 02:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
       "fingerprint": "51b04e0e661dd7ab04bd1069e8ba694ff3870857",
       "signal_type": "recall",
       "matched": "[\"недоброкачественн\"]",
@@ -2155,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "херсонская область",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "c5f692e31a9d0884a952209bab46eedc7cb28dbb",
-      "signal_type": "recall",
-      "matched": "[\"изъят\"]",
-      "source_id": "fsvps-news",
-      "title": "В Ивановской области по материалам Россельхознадзора судом вынесено решение об изъятии участка сельхозназначения у собственника",
-      "url": "https://fsvps.gov.ru/news/v-ivanovskoj-oblasti-po-materialam-rosselhoznadzora-sudom-vyneseno-reshenie-ob-izyatii-uchastka-selhoznaznacheniya-u-sobstvennika/",
-      "summary": "5 ноября 2026 года в Управление Россельхознадзора по Владимирской, Костромской и Ивановской областям поступило решение Фурмановского городского суда Ивановской области об изъятии земельного участка путем продажи с публичных торгов. 27 октября 2026 года Фурмановский городской суд Ивановской области вынес решение об изъятии у собственника неиспользуемого земельного участка сельскохозяйственного назначения, расположенного в Ивановской области. [&#8230;]",
-      "published_at": "2026-11-06T14:39:53Z",
-      "created_at": "2026-11-06 20:20:52",
-      "verdict": "confirmed",
-      "ai_summary": "Судом вынесено решение об изъятии участка сельхозназначения у собственника в Ивановской области",
-      "product": null,
-      "series": null,
-      "region": "Ивановская область",
-      "disease": null,
-      "order_no": null,
-      "ai_at": "2026-11-06 20:21:03",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "ивановская область",
       "dup_count": 1
     }
   ]
