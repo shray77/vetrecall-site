@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-06T02:20:52.041Z",
+  "generated_at": "2026-12-07T08:20:54.256Z",
   "items": [
+    {
+      "fingerprint": "98426c5239f558301e65f57f066733d491981e87",
+      "signal_type": "recall",
+      "matched": "[\"изъят\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "Страховая компания &#171;РСХБ-Страхование&#187; возместила убытки птицеводческому предприятию на 43 млн ...",
+      "url": "https://meatinfo.ru/news/strahovaya-kompaniya-rshb-strahovanie-vozmestila-ubitki-515981",
+      "summary": "По решению исполнительного органа власти региона было изъято более 270 тысяч голов птицы, что привело к значительным потерям. Однако ...",
+      "published_at": "2026-12-06T10:48:00.000Z",
+      "created_at": "2026-12-07 08:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "a634a16e40c654422d56451ce10665d4352a0f05",
       "signal_type": "outbreak",
@@ -2155,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "япония",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "cca9735795740388ad44c34913901dd6976daa9d",
-      "signal_type": "outbreak",
-      "matched": "[\"ящур\",\"нодулярн\"]",
-      "source_id": "fsvps-news",
-      "title": "В Херсонской области Россельхознадзором отобрано более 500 проб для обеспечения эпизоотической безопасности",
-      "url": "https://fsvps.gov.ru/news/v-hersonskoj-oblasti-rosselhoznadzorom-otobrano-bolee-500-prob-dlya-obespecheniya-epizooticheskoj-bezopasnosti/",
-      "summary": "С 1 января по 3 ноября 2026 года сотрудниками отдела ветеринарного контроля и надзора по Херсонской области Азово-Черноморского межрегионального управления Россельхознадзора проведен мониторинг эпизоотического состояния области. Инспекторами было отобрано 548 проб (цельной крови, сыворотки крови, биоматериала) на такие заболевания как ящур, лейкоз крупного рогатого скота, контагиозная плевропневмония крупного рогатого скота, нодулярный дерматит крупного рогатого [&#8230;]",
-      "published_at": "2026-11-06T17:23:42Z",
-      "created_at": "2026-11-06 20:20:52",
-      "verdict": "noise",
-      "ai_summary": "Сотрудниками отдела ветеринарного контроля и надзора по Херсонской области проведен мониторинг эпизоотического состояния области.",
-      "product": null,
-      "series": null,
-      "region": "Херсонская область",
-      "disease": "ящур, лейкоз крупного рогатого скота, контагиозная плевропневмония крупного рогатого скота, нодулярный дерматит крупного рогатого",
-      "order_no": null,
-      "ai_at": "2026-11-06 20:21:00",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "херсонская область",
       "dup_count": 1
     }
   ]
