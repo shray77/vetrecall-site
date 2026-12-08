@@ -1,6 +1,6 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-08T16:20:53.878Z",
+  "generated_at": "2026-12-08T20:20:53.298Z",
   "items": [
     {
       "fingerprint": "76ef463f77b5eb80748362e0faafe15d6e3e50f3",
@@ -12,6 +12,29 @@
       "summary": "В Кишиневе с ноября выявили три очага африканской чумы свиней. В ходе эпидемиологических расследований специалисты Национального агентства по безопасности пищевых продуктов (ANSA) установили, что ...",
       "published_at": "2026-12-08T07:40:00.000Z",
       "created_at": "2026-12-08 16:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "2a1918c2fa9656798c97c1a1c8ba477a76fa0692",
+      "signal_type": "recall",
+      "matched": "[\"приостанов\"]",
+      "source_id": "fsvps-news",
+      "title": "В Ульяновской области Россельхознадзором признано недействительными 6 деклараций о соответствии на пищевую продукцию",
+      "url": "https://fsvps.gov.ru/news/v-ulyanovskoj-oblasti-rosselhoznadzorom-priznano-nedejstvitelnymi-6-deklaraczij-o-sootvetstvii-na-pishhevuyu-produkcziyu/",
+      "summary": "По данным на 8 декабря, с начала 2026 года Управлением Россельхознадзора по Чувашской Республике и Ульяновской области признано недействительными 6 деклараций о соответствии на продукцию ульяновских производителей, действие ещё 2 деклараций приостановлено. В частности, 4 декабря 2026 года специалисты Службы признали недействительной декларацию о соответствии на сметану, произведённую ООО ТПК «Молокопродукт» (Новомалыклинский район Ульяновской [&#8230;]",
+      "published_at": "2026-12-08T07:12:54Z",
+      "created_at": "2026-12-08 20:20:52",
       "verdict": null,
       "ai_summary": null,
       "product": null,
@@ -2155,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "молдавия",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "9e4eb632c184952452f5d74d502849a26f65f685",
-      "signal_type": "recall",
-      "matched": "[\"приостанов\"]",
-      "source_id": "bing-recall-series",
-      "title": "Россельхознадзором в Забайкалье приостановлено действие 2 деклараций на рыбную продукцию",
-      "url": "https://fsvps.gov.ru/news/rosselhoznadzorom-v-zabajkale-priostanovleno-dejstvie-2-deklaraczij-na-rybnuyu-produkcziyu/",
-      "summary": "Декларация, зарегистрированная ИП Панковой О.С. на пищевую рыбную продукцию горячего ...",
-      "published_at": "2026-11-09T02:22:00.000Z",
-      "created_at": "2026-11-24 22:20:52",
-      "verdict": null,
-      "ai_summary": null,
-      "product": null,
-      "series": null,
-      "region": null,
-      "disease": null,
-      "order_no": null,
-      "ai_at": null,
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": null,
       "dup_count": 1
     }
   ]
