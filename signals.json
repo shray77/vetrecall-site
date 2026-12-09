@@ -1,6 +1,6 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-08T20:20:53.298Z",
+  "generated_at": "2026-12-09T08:20:53.106Z",
   "items": [
     {
       "fingerprint": "76ef463f77b5eb80748362e0faafe15d6e3e50f3",
@@ -81,6 +81,29 @@
       "summary": "По решению исполнительного органа власти региона было изъято более 270 тысяч голов птицы, что привело к значительным потерям. Однако ...",
       "published_at": "2026-12-06T10:48:00.000Z",
       "created_at": "2026-12-07 08:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "d932036ee17b664b218a548e6714b8b3c62dd8d3",
+      "signal_type": "outbreak",
+      "matched": "[\"африканская чума\"]",
+      "source_id": "bing-outbreak-achs",
+      "title": "Африканская чума свиней поставила бабирусс на грань полного исчезновения",
+      "url": "https://vetandlife.ru/epizootic-situation/afrikanskaya-chuma-svinej-postavila-babiruss-na-gran-polnogo-ischeznoveniya/",
+      "summary": "Сулавесские бабируссы оказались в шаге от полного исчезновения из-за стремительного распространения опасного вируса. Международный союз охраны природы (МСОП) присвоил этим экзотическим млекопитающим к ...",
+      "published_at": "2026-12-05T04:00:00.000Z",
+      "created_at": "2026-12-09 08:20:51",
       "verdict": null,
       "ai_summary": null,
       "product": null,
@@ -2155,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "красноярский край",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "d65a116f884c39bb87315f888e624256db887533",
-      "signal_type": "outbreak",
-      "matched": "[\"птичий грипп\",\"бешенств\"]",
-      "source_id": "bing-outbreak-other",
-      "title": "Эпизоотическая ситуация в Молдове: и бешенство, и птичий грипп, и чума",
-      "url": "https://logos-pres.md/ru/novosti/epizooticheskaya-situatsiya-v-moldove-i-beshenstvo-i-ptichiy-gripp-i-chuma/",
-      "summary": "За прошлую неделю на территории страны было зарегистрировано пять вспышек заболеваний животных – три случая бешенства и два случая птичьего гриппа.",
-      "published_at": "2026-11-09T04:53:00.000Z",
-      "created_at": "2026-11-09 14:20:52",
-      "verdict": "probable",
-      "ai_summary": "За прошлую неделю на территории страны было зарегистрировано пять вспышек заболеваний животных",
-      "product": null,
-      "series": null,
-      "region": "Молдавия",
-      "disease": "бешенство, птичий грипп, чума",
-      "order_no": null,
-      "ai_at": "2026-11-09 14:20:56",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "молдавия",
       "dup_count": 1
     }
   ]
