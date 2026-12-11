@@ -1,6 +1,6 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-11T02:20:53.412Z",
+  "generated_at": "2026-12-11T22:20:52.259Z",
   "items": [
     {
       "fingerprint": "d14b517183248de257077ed4fc59d309c63d97f3",
@@ -656,6 +656,29 @@
       "summary": "Эпидемический паротит широко известен в народе как свинка: при заражении отекают слюнные железы, лицо раздувает. Вирус способен привести как к мужскому, так и к женскому бесплодию. Среди последствий — ...",
       "published_at": "2026-11-26T23:00:00.000Z",
       "created_at": "2026-11-27 08:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "d1e82ce50dc6c3b4ba689cfeb774ec2f2858e6c9",
+      "signal_type": "recall",
+      "matched": "[\"брак\"]",
+      "source_id": "bing-recall-series",
+      "title": "Россельхознадзор забраковал 4 тысячи тонн рапса в Новосибирской области",
+      "url": "https://www.nsk.kp.ru/online/news/7295711/",
+      "summary": "Сибирское межрегиональное управление Россельхознадзора объявило два предостережения ...",
+      "published_at": "2026-11-26T16:09:00.000Z",
+      "created_at": "2026-12-11 22:20:51",
       "verdict": null,
       "ai_summary": null,
       "product": null,
@@ -2155,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "оренбургская область",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "4c4ab7af17de69753f6936791e8dba80eeba901e",
-      "signal_type": "outbreak",
-      "matched": "[\"птичий грипп\",\"бешенств\"]",
-      "source_id": "bing-outbreak-other",
-      "title": "За неделю в Молдове обнаружили 5 очагов опасных болезней животных: каких",
-      "url": "https://esp.md/ru/sobytiya/2026/11/09/za-nedelyu-v-moldove-obnaruzhili-5-ochagov-opasnyh-bolezney-zhivotnyh-kakih",
-      "summary": "В разных районах Молдовы выявили бешенство у крупного рогатого скота и у собаки, птичий грипп – у двух лебедей, а также зарегистрировали африканскую чуму свиней. Фото сгенерировано ИИ ...",
-      "published_at": "2026-11-09T07:45:00.000Z",
-      "created_at": "2026-11-09 20:20:52",
-      "verdict": "noise",
-      "ai_summary": "В разных районах Молдовы выявили бешенство у крупного рогатого скота и у собаки, птичий грипп – у двух лебедей, а также зарегистрировали африканскую чуму свиней",
-      "product": null,
-      "series": null,
-      "region": null,
-      "disease": "бешенство, птичий грипп, африканская чума свиней",
-      "order_no": null,
-      "ai_at": "2026-11-09 20:20:58",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": null,
       "dup_count": 1
     }
   ]
