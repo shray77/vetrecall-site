@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-09T08:20:53.106Z",
+  "generated_at": "2026-12-11T00:20:52.912Z",
   "items": [
+    {
+      "fingerprint": "d14b517183248de257077ed4fc59d309c63d97f3",
+      "signal_type": "recall",
+      "matched": "[\"приостанов\"]",
+      "source_id": "fsvps-news",
+      "title": "Россельхознадзор приостановил экспорт продукции оренбургского предприятия из-за нарушений прослеживаемости убойного скота",
+      "url": "https://fsvps.gov.ru/news/rosselhoznadzor-priostanovil-eksport-produkczii-orenburgskogo-predpriyatiya-iz-za-narushenij-proslezhivaemosti-ubojnogo-skota/",
+      "summary": "Россельхознадзор ограничил с 4 декабря 2026 года право экспорта продукции оренбургского мясоперерабатывающего предприятия в связи с выявленными нарушениями прослеживаемости убойного скота. Решение принято по результатам планового контрольного мероприятия, проведенного Управлением Россельхознадзора по Оренбургской области. Мониторинг компонента «Меркурий» ФГИС «ВетИС» показал, что на предприятие поступило 78 голов крупного рогатого скота без ветеринарных сопроводительных документов. [&#8230;]",
+      "published_at": "2026-12-10T14:59:07Z",
+      "created_at": "2026-12-11 00:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "76ef463f77b5eb80748362e0faafe15d6e3e50f3",
       "signal_type": "outbreak",
@@ -2155,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "свердловская область",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "faf47198531b3878a1577084563237eddbb5f4d6",
-      "signal_type": "outbreak",
-      "matched": "[\"грипп птиц\",\"болезнь ньюкасла\"]",
-      "source_id": "fsvps-news",
-      "title": "На красноярскую птицефабрику под контролем Россельхознадзора ввезено более 140 тысяч инкубационных яиц из-за рубежа",
-      "url": "https://fsvps.gov.ru/news/na-krasnoyarskuyu-pticzefabriku-pod-kontrolem-rosselhoznadzora-vvezeno-bolee-140-tysyach-inkubaczionnyh-yaicz-iz-za-rubezha/",
-      "summary": "5 ноября 2026 года специалистами Управления Россельхознадзора по Красноярскому краю проведен ветеринарный контроль 24 партий инкубационных яиц кур. На одну из птицефабрик региона для дальнейшего выращивания из Узбекистана ввезено 144,7 тыс. шт. инкубационных яиц. Яйцо исследовано на сальмонеллёз, болезнь Ньюкасла, инфекционный бронхит, пуллороз и грипп птиц. Также проведена влажная дезинфекция. В ходе проведения документарного [&#8230;]",
-      "published_at": "2026-11-09T06:33:01Z",
-      "created_at": "2026-11-09 08:20:52",
-      "verdict": "confirmed",
-      "ai_summary": "Введено 144,7 тыс. инкубационных яиц из Узбекистана",
-      "product": null,
-      "series": null,
-      "region": "Красноярский край",
-      "disease": null,
-      "order_no": null,
-      "ai_at": "2026-11-09 08:21:02",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "красноярский край",
       "dup_count": 1
     }
   ]
