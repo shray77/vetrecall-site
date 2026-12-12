@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-12T04:20:53.220Z",
+  "generated_at": "2026-12-12T10:20:52.418Z",
   "items": [
+    {
+      "fingerprint": "72b96a9d5395ef226898d2443250256c250aeaea",
+      "signal_type": "recall",
+      "matched": "[\"запрещен\"]",
+      "source_id": "fsvps-news",
+      "title": "Россельхознадзором установлены нарушения при ввозе в Приморье 20 тонн партии импортных креветок",
+      "url": "https://fsvps.gov.ru/news/rosselhoznadzorom-ustanovleny-narusheniya-pri-vvoze-v-primore-20-tonn-partii-importnyh-krevetok/",
+      "summary": "9 декабря 2026 года Приморским межрегиональным управлением Россельхознадзора запрещен выпуск в оборот партии черных тигровых креветок весом 20 т в связи с выявленными нарушениями. Партия поступила в порт Владивостока из Бангладеш в начале декабря. Владельцем товара является предприятие из Москвы. При проверке документов на партию государственным инспектором Россельхознадзора установлено, что название товара в ветеринарно-сопроводительных документах [&#8230;]",
+      "published_at": "2026-12-11T18:12:27Z",
+      "created_at": "2026-12-12 10:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "d14b517183248de257077ed4fc59d309c63d97f3",
       "signal_type": "recall",
@@ -2155,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "тверская область",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "913ff3244ca87b7d450483a40101224e312a547b",
-      "signal_type": "recall",
-      "matched": "[\"аннулирован\"]",
-      "source_id": "fsvps-news",
-      "title": "Россельхознадзором выявлены нарушения при декларировании молочной и мясной продукции в Кабардино-Балкарии",
-      "url": "https://fsvps.gov.ru/news/rosselhoznadzorom-vyyavleny-narusheniya-pri-deklarirovanii-molochnoj-i-myasnoj-produkczii-v-kabardino-balkarii/",
-      "summary": "С 10 октября по 6 ноября 2026 года в ходе контрольно-надзорных мероприятий Управлением Россельхознадзора по Кабардино-Балкарской Республике и Республике Северная Осетия – Алания установлены нарушения обязательных требований при оформлении деклараций о соответствии на пищевую продукцию. По итогам рассмотрения документов принято решение о признании недействительными 12 деклараций. Из общего числа аннулированных документов 8 деклараций касались [&#8230;]",
-      "published_at": "2026-11-09T15:44:39Z",
-      "created_at": "2026-11-10 00:20:52",
-      "verdict": "probable",
-      "ai_summary": "Россельхознадзором выявлены нарушения при декларировании молочной и мясной продукции в Кабардино-Балкарии",
-      "product": null,
-      "series": null,
-      "region": "Кабардино-Балкария",
-      "disease": null,
-      "order_no": null,
-      "ai_at": "2026-11-10 00:20:57",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "кабардино балкария",
       "dup_count": 1
     }
   ]
