@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-13T04:20:53.233Z",
+  "generated_at": "2026-12-14T14:20:53.116Z",
   "items": [
+    {
+      "fingerprint": "3642fa9874193e53dff65c9bd729ae8c735ba4c5",
+      "signal_type": "outbreak",
+      "matched": "[\"высокопатогенн\",\"вспышк\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "В Лудзенском крае выявили вспышку высокопатогенного птичьего гриппа H5N1",
+      "url": "https://gorod.lv/novosti/371415-v-ludzenskom-krae-vyyavili-vspyshku-vysokopatogennogo-ptichego-grippa-h5n1",
+      "summary": "В Салнаве Лудзенского края на частном приусадебном хозяйстве зафиксирована вспышка высокопатогенного птичьего гриппа H5N1. Инфекция подтверждена примерно у 45 домашних птиц разных видов. Результаты ла ...",
+      "published_at": "2026-12-14T02:59:00.000Z",
+      "created_at": "2026-12-14 14:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "66f6eccc3efc7bfea79d8639dd3f2401d5fb050b",
       "signal_type": "recall",
@@ -2155,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "север",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "c4f600238e628cf11fd432e1dabe2848431df128",
-      "signal_type": "recall",
-      "matched": "[\"приостанов\"]",
-      "source_id": "bing-recall-series",
-      "title": "В Рязанской области приостановили продажу ветпрепарата &#171;Метробиотик&#187;",
-      "url": "https://rzn.mk.ru/social/2026/11/11/v-ryazanskoy-oblasti-priostanovili-prodazhu-vetpreparata-metrobiotik.html",
-      "summary": "В Рязанской области приостановлено обращение ветеринарного препарата &#171;Метробиотик&#187; серии 15 производства российской компании &#171;БиоХимФарм&#187; ...",
-      "published_at": "2026-11-11T06:18:00.000Z",
-      "created_at": "2026-11-12 02:20:52",
-      "verdict": "confirmed",
-      "ai_summary": "Приостановлено обращение ветеринарного препарата «Метробиотик» серии 15 производства российской компании «БиоХимФарм»",
-      "product": "Метробиотик",
-      "series": "15",
-      "region": "Рязанская область",
-      "disease": null,
-      "order_no": null,
-      "ai_at": "2026-11-12 02:20:57",
-      "product_norm": "метробиотик",
-      "series_digits": "15",
-      "region_norm": "рязанская область",
       "dup_count": 1
     }
   ]
