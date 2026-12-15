@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-14T16:20:53.436Z",
+  "generated_at": "2026-12-15T02:20:55.384Z",
   "items": [
+    {
+      "fingerprint": "1fb2d585746579492e613ce32cf098c88129515b",
+      "signal_type": "recall",
+      "matched": "[\"приостанов\"]",
+      "source_id": "bing-outbreak-achs",
+      "title": "Испытывающая трудности мясная промышленность до сих пор борется с последствиями АЧС",
+      "url": "https://rus.err.ee/1610224270/ispytyvajuwaja-trudnosti-mjasnaja-promyshlennost-do-sih-por-boretsja-s-posledstvijami-achs",
+      "summary": "Приостановка работы мясоперерабатывающего предприятия Oskar не отражает общих проблем мясного сектора, утверждают представители аграрной отрасли. При этом ситуация в мясной промышленности остается сло ...",
+      "published_at": "2026-12-14T10:17:00.000Z",
+      "created_at": "2026-12-15 02:20:54",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "0154c2ff78d9261abc1f39e5636689aed98c8dfe",
       "signal_type": "recall",
@@ -2155,29 +2178,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "йечхон кенсан пукто",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "e3f997211a65c6dab44b7fadd3a1adeffb75d039",
-      "signal_type": "recall",
-      "matched": "[\"незарегистрир\"]",
-      "source_id": "fsvps-news",
-      "title": "В Хабаровском крае Россельхознадзором выявлена продажа незарегистрированных животных",
-      "url": "https://fsvps.gov.ru/news/v-habarovskom-krae-rosselhoznadzorom-vyyavlena-prodazha-nezaregistrirovannyh-zhivotnyh/",
-      "summary": "10 ноября 2026 года Приморским межрегиональным управлением Россельхознадзора объявлены предостережения физическим лицам за продажу через сервис бесплатных объявлений «Авито» животных, не зарегистрированных в компоненте «Хорриот». В ходе мониторинга сети Интернет 28 октября Управлением Россельхознадзора обнаружены объявления о продаже скота, размещенные Поливаевой Д.Ю. и Жуковской М.Е. из города Хабаровска. Поливаева Д.Ю. разместила на «Авито» объявления [&#8230;]",
-      "published_at": "2026-11-11T13:38:04Z",
-      "created_at": "2026-11-11 20:20:52",
-      "verdict": "probable",
-      "ai_summary": "В Хабаровском крае Россельхознадзором выявлена продажа незарегистрированных животных",
-      "product": null,
-      "series": null,
-      "region": "Хабаровский край",
-      "disease": null,
-      "order_no": null,
-      "ai_at": "2026-11-11 20:20:56",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "хабаровский край",
       "dup_count": 1
     }
   ]
