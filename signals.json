@@ -1,6 +1,6 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-16T14:20:52.112Z",
+  "generated_at": "2026-12-16T16:20:52.975Z",
   "items": [
     {
       "fingerprint": "ac15b9a5a9ca3fa2d6177c1472275e1d217cdfd1",
@@ -242,6 +242,29 @@
       "summary": "Ветслужба Кипра решила забить отару в Дромолаксии после протестов фермеров. По данным кипрских СМИ, ветеринарная служба изменила решение и приказала забить отару с ящуром после возражений фермеров пят ...",
       "published_at": "2026-12-10T08:18:00.000Z",
       "created_at": "2026-12-11 02:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "82470cffeb25c51f2ed2c153984f3ff5374c60a0",
+      "signal_type": "outbreak",
+      "matched": "[\"ачс\",\"вспышк\"]",
+      "source_id": "bing-outbreak-achs",
+      "title": "Главная — Новости — В Княгинском районе зафиксирована вспышка АЧС",
+      "url": "https://nntv.tv/?id=202243",
+      "summary": "Вирус африканской чумы свиней (АЧС) выявлен на в г. Княгинино Нижегородской области. Об этом сообщает РИА &#171;Время Н&#187;. Вирус выявлен в ...",
+      "published_at": "2026-12-09T16:00:00.000Z",
+      "created_at": "2026-12-16 16:20:51",
       "verdict": null,
       "ai_summary": null,
       "product": null,
@@ -2139,15 +2162,7 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "норвегия",
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "В Норвегии уничтожат 13 тысяч кур",
-          "url": "https://minval.az/news/124562632",
-          "source_id": "bing-outbreak-other",
-          "published_at": "2026-11-14T08:19:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "2a5e871f79ccbc5d2a4a146b6172718fd41e684f",
