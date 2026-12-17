@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-16T22:20:53.907Z",
+  "generated_at": "2026-12-17T22:20:53.382Z",
   "items": [
+    {
+      "fingerprint": "b9a79fe8be308b75a2f4f0351878eca56e8d818f",
+      "signal_type": "outbreak",
+      "matched": "[\"ачс\"]",
+      "source_id": "fsvps-news",
+      "title": "В подведомственном Россельхознадзору ФГБУ «ВНИИЗЖ» во Владимире прошла лекция для участников научного кружка о строении и свойствах вирусов",
+      "url": "https://fsvps.gov.ru/news/v-podvedomstvennom-rosselhoznadzoru-fgbu-vniizzh-vo-vladimire-proshla-lekcziya-dlya-uchastnikov-nauchnogo-kruzhka-o-stroenii-i-svojstvah-virusov/",
+      "summary": "17 декабря 2026 года отдел образования и научной информации подведомственного Россельхознадзору ФГБУ «ВНИИЗЖ» организовал очередное профориентационное мероприятие для участников научного кружка института. Перед старшеклассниками выступил старший научный сотрудник референтной лаборатории по африканской чуме свиней (АЧС), кандидат биологических наук Роман Чернышев. В ходе занятия учащиеся ознакомились с особенностями строения вирусных частиц – вирионов, их основными [&#8230;]",
+      "published_at": "2026-12-17T14:28:07Z",
+      "created_at": "2026-12-17 22:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "8a2213fd4345caa28acc5f7030807c46f1e1b108",
       "signal_type": "recall",
@@ -2185,29 +2208,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "кедайняйский район",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "04416df1204d47196b8dc8d3c872b49a732af09a",
-      "signal_type": "outbreak",
-      "matched": "[\"птичий грипп\"]",
-      "source_id": "bing-outbreak-other",
-      "title": "В Мурманске проверили 100 проб на опасный для человека птичий грипп",
-      "url": "https://novosti-murmanskoy-oblasti.ru/murmansk/66988-v-murmanske-proverili-100-prob-na-opasnyy-dlya-cheloveka-ptichiy-gripp",
-      "summary": "Вирус передается через помет, корма, воду, инвентарь, транспорт и одежду персонала, поэтому владельцам хозяйств важно внимательно следить за состоянием поголовья. Внимание нужно обращать на такие ...",
-      "published_at": "2026-11-16T05:36:00.000Z",
-      "created_at": "2026-11-16 18:20:52",
-      "verdict": "probable",
-      "ai_summary": "В Мурманске проверили 100 проб на опасный для человека птичий грипп",
-      "product": null,
-      "series": null,
-      "region": "Мурманская область",
-      "disease": "птичий грипп",
-      "order_no": null,
-      "ai_at": "2026-11-16 20:21:00",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "мурманская область",
       "dup_count": 1
     }
   ]
