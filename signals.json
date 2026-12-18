@@ -1,7 +1,53 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-17T22:20:53.382Z",
+  "generated_at": "2026-12-18T06:20:53.629Z",
   "items": [
+    {
+      "fingerprint": "8e297f13f9ef2555ae87984fd0a8a73a6191c27e",
+      "signal_type": "recall",
+      "matched": "[\"уничтож\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "Более сотни кур-несушек уничтожат по одной причине",
+      "url": "https://radio1.ru/news/proisshestviya/bolee-sotni-kur-nesushek-unichtozhat-po-odnoi-prichine/",
+      "summary": "На ферме в Швеции уничтожат 135 кур, которые могут стать потенциальными переносчиками вируса гриппа. Об этом информирует агентство TT.",
+      "published_at": "2026-12-17T17:48:00.000Z",
+      "created_at": "2026-12-18 06:20:52",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "7a6c4bd94562c3375ec3be10479f2d6254368a85",
+      "signal_type": "recall",
+      "matched": "[\"уничтож\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "В Швеции уничтожат 135 тыс. кур из-за вспышки птичьего гриппа",
+      "url": "https://news.am/ru/news/1082067",
+      "summary": "В Швеции распорядились уничтожить 135 тыс. кур после обнаружения вируса птичьего гриппа на птицеферме, сообщает агентство TT. Ферма расположена примерно в 250 км ...",
+      "published_at": "2026-12-17T16:55:00.000Z",
+      "created_at": "2026-12-18 06:20:52",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "b9a79fe8be308b75a2f4f0351878eca56e8d818f",
       "signal_type": "outbreak",
@@ -2131,15 +2177,7 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "латвия",
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Объявлено, что в Латвии выявлен очаг высокопатогенного птичьего гриппа",
-          "url": "https://rus.jauns.lv/article/novosti/738336-obieiavleno-cto-v-latvii-vyiavlen-ocag-vysokopatogennogo-pticego-grippa",
-          "source_id": "bing-outbreak-other",
-          "published_at": "2026-11-16T07:20:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "7bd8a7861cdfbec83d52aa61e999d5da26222725",
@@ -2185,29 +2223,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "f7c3cbd033501f00022233a018afc4015ce68816",
-      "signal_type": "outbreak",
-      "matched": "[\"вспышк\"]",
-      "source_id": "bing-outbreak-achs",
-      "title": "В Кедайняйском районе – вспышка африканской чумы свиней: в хозяйстве держат 26 000 голов",
-      "url": "https://www.delfi.lt/ru/news/lithuania/v-kedaynyayskom-rayone-vspyshka-afrikanskoy-chumy-sviney-v-hozyaystve-derzhat-26-000-golov-120334933",
-      "summary": "В хозяйстве Кедайняйского района в понедельник, 16 ноября, была подтверждена вспышка африканской чумы свиней. Это первый в этом году случай данного заболевания в хозяйстве, сообщает Государственная пр ...",
-      "published_at": "2026-11-16T16:00:00.000Z",
-      "created_at": "2026-11-17 06:20:52",
-      "verdict": "confirmed",
-      "ai_summary": "В хозяйстве Кедайняйского района в понедельник, 16 ноября, была подтверждена вспышка африканской чумы свиней.",
-      "product": null,
-      "series": null,
-      "region": "Кедайняйский район",
-      "disease": "африканская чума свиней",
-      "order_no": null,
-      "ai_at": "2026-11-17 06:20:58",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "кедайняйский район",
       "dup_count": 1
     }
   ]
