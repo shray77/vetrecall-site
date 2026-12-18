@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-18T06:20:53.629Z",
+  "generated_at": "2026-12-18T12:20:54.057Z",
   "items": [
+    {
+      "fingerprint": "dab293f107bade2a2282eb8b92a09343d1be0f34",
+      "signal_type": "outbreak",
+      "matched": "[\"вспышк\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "В еще одном округе Красноярского края ввели карантин из-за вспышки узелкового дерматита. У ...",
+      "url": "https://kedr.media/news/v-eshhe-odnom-okruge-krasnoyarskogo-kraya-vveli-karantin-iz-za-vspyshki-uzelkovogo-dermatita-u-mestnyh-izymayut-skot/",
+      "summary": "В Дзержинско-Тасеевском округе Красноярского края ввели режим повышенной готовности из-за вспышки заразного узелкового дерматита крупного рогатого скота. С 17 декабря по 21 января в село Нижний Танай ...",
+      "published_at": "2026-12-18T02:23:00.000Z",
+      "created_at": "2026-12-18 12:20:52",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "8e297f13f9ef2555ae87984fd0a8a73a6191c27e",
       "signal_type": "recall",
@@ -2200,29 +2223,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "калужская область",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "cac93a3a40e03ec7f5bc3d5d90719f60a7eb9a28",
-      "signal_type": "recall",
-      "matched": "[\"изъят\"]",
-      "source_id": "fsvps-news",
-      "title": "В Архангельской области по материалам Россельхознадзора у фермера изъят земельный участок сельскохозяйственного назначения",
-      "url": "https://fsvps.gov.ru/news/v-arhangelskoj-oblasti-po-materialam-rosselhoznadzora-u-fermera-izyat-zemelnyj-uchastok-selskohozyajstvennogo-naznacheniya/",
-      "summary": "12 ноября 2026 года в адрес Североморского межрегионального управления Россельхознадзора поступило решение Арбитражного суда Архангельской области об изъятии у главы КФХ Гафарова А.А.о. земельного участка сельскохозяйственного назначения в связи с неиспользованием его по целевому назначению. Ранее, в апреле 2026 года Служба направила в адрес Министерства имущественных отношений Архангельской области материалы контрольных и профилактических мероприятий, подтверждающие, [&#8230;]",
-      "published_at": "2026-11-16T18:47:28Z",
-      "created_at": "2026-11-17 00:20:52",
-      "verdict": "noise",
-      "ai_summary": null,
-      "product": null,
-      "series": null,
-      "region": null,
-      "disease": null,
-      "order_no": null,
-      "ai_at": "2026-11-17 00:21:00",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": null,
       "dup_count": 1
     }
   ]
