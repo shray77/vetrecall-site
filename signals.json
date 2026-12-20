@@ -1,6 +1,6 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-19T16:20:53.717Z",
+  "generated_at": "2026-12-20T12:20:52.638Z",
   "items": [
     {
       "fingerprint": "fe1025f9c4d6e43d22bfcbf3b326a26c254ef110",
@@ -1974,6 +1974,29 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "4157d5410b69d2a335289840bb57e0efdd275515",
+      "signal_type": "recall",
+      "matched": "[\"приостанов\"]",
+      "source_id": "bing-recall-series",
+      "title": "Движение поездов по Крымскому мосту приостановлено",
+      "url": "https://www.gazeta.press/army/news/2026/11/19/29780329.shtml",
+      "summary": "Движение поездов по Крымскому мосту приостановлено после ночных ударов по нему беспилотников Вооруженных сил Украины (ВСУ). Об этом ...",
+      "published_at": "2026-11-18T23:43:00.000Z",
+      "created_at": "2026-12-20 12:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
       "fingerprint": "9031b6fc80b7dd5c55ec4d88153b90a4cb51173f",
       "signal_type": "outbreak",
       "matched": "[\"уничтож\"]",
@@ -2215,29 +2238,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "7f13688cbaec987230b8142bfb47d15441f58641",
-      "signal_type": "outbreak",
-      "matched": "[\"ачс\",\"вспышк\"]",
-      "source_id": "bing-outbreak-achs",
-      "title": "В районе Литвы со вспышкой инфекции на свинокомплексе ввели экстремальную ситуацию",
-      "url": "https://kvedomosti.ru/?p=1223657",
-      "summary": "Экстремальная ситуация муниципального уровня объявлена в Кедайнском районе Литвы, где на свиноводческом комплексе сельхозпредприятия Bekonas LT зафиксирована вспышка африканской чумы свиней (АЧС).\"Реш ...",
-      "published_at": "2026-11-17T07:56:00.000Z",
-      "created_at": "2026-11-17 18:20:52",
-      "verdict": "confirmed",
-      "ai_summary": "Экстремальная ситуация объявлена в Кедайнском районе Литвы из-за вспышки африканской чумы свиней на свиноводческом комплексе сельхозпредприятия Bekonas LT",
-      "product": null,
-      "series": null,
-      "region": "Литва",
-      "disease": "африканская чума свиней",
-      "order_no": null,
-      "ai_at": "2026-11-17 18:20:58",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "литва",
       "dup_count": 1
     }
   ]
