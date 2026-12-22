@@ -1,6 +1,6 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-22T00:20:54.895Z",
+  "generated_at": "2026-12-22T06:20:53.467Z",
   "items": [
     {
       "fingerprint": "891d795ac9fff0bfd2ed1f0c16cdf2c62a848043",
@@ -89,6 +89,29 @@
       "summary": "17 декабря 2026 года Приморским межрегиональным управлением Россельхознадзора при ввозе на территорию России партии импортных кормовых добавок выявлено нарушение единых ветеринарно-санитарных требований ЕАЭС. Движение товара приостановлено. Партия кормовых добавок разного вида («Стеллар А», «Стеллар Фит Супим», Стеллар Х» и «Стеллар Про») общим весом 160 т поступила на территорию одного из портов Владивостока 9 декабря. [&#8230;]",
       "published_at": "2026-12-21T08:22:52Z",
       "created_at": "2026-12-21 16:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "127ce81d60284f65594df97187c3e9890bb037c1",
+      "signal_type": "recall",
+      "matched": "[\"уничтож\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "&#171;Вирус нашли у 49 уток&#187;: Венгрия уничтожила почти 19 тысяч птиц из-за птичьего гриппа",
+      "url": "https://news.rambler.ru/world/57644295-virus-nashli-u-49-utok-vengriya-unichtozhila-pochti-19-tysyach-ptits-iz-za-ptichego-grippa/",
+      "summary": "Вспышка птичьего гриппа H5N1 была зарегистрирована на одной из ферм в Венгрии. Вирус обнаружили у 49 уток, после чего ветеринарные службы приняли решение о немедленном уничтожении ...",
+      "published_at": "2026-12-21T08:20:00.000Z",
+      "created_at": "2026-12-22 06:20:52",
       "verdict": null,
       "ai_summary": null,
       "product": null,
@@ -2209,15 +2232,7 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "индия",
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Власти Индии уничтожат более 26 тысяч домашних птиц из-за птичьего гриппа",
-          "url": "https://riamo.ru/news/zdravoohranenie/vlasti-indii-unichtozhat-bolee-26-tysjach-domashnih-ptits-iz-za-ptichego-grippa/",
-          "source_id": "bing-outbreak-other",
-          "published_at": "2026-11-18T17:26:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "d49b4703fb02029d3d9873df109bec9eb1243396",
