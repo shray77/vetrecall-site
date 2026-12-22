@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-22T12:20:53.450Z",
+  "generated_at": "2026-12-22T18:20:53.238Z",
   "items": [
+    {
+      "fingerprint": "5708e9b8cdd491f5b921269b6a01d757af9585a0",
+      "signal_type": "outbreak",
+      "matched": "[\"птичий грипп\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "Водную во Владикавказе закрыли на карантин из-за подозрения на птичий грипп у погибших лебедей",
+      "url": "https://www.ossetia.tv/2026/12/22/vodnuyu-vo-vladikavkaze-zakryli-na-karantin-iz-za-podozreniya-na-ptichij-gripp-u-pogibshih-lebedej/",
+      "summary": "Общество Здание образовательного учреждения было построено 60 лет назад и нуждалось в комплексном обновлении, сообщил вице-премьер Северной Осетии Георгий Атаров. В ходе... &#171;Лебедей временно переместя ...",
+      "published_at": "2026-12-21T16:00:00.000Z",
+      "created_at": "2026-12-22 18:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "15e14bde21fc06d940e9ea24d66eb14d32f07192",
       "signal_type": "outbreak",
@@ -2232,29 +2255,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "597449a6c23fd71fba66845957f3870d6ea8b116",
-      "signal_type": "outbreak",
-      "matched": "[\"уничтож\"]",
-      "source_id": "bing-outbreak-other",
-      "title": "Птичий грипп атакует Кералу: в Индии уничтожат более 26 тысяч птиц",
-      "url": "https://argumenti.ru/world/ptichiy-gripp-atakuet-keralu-v-indii-unichtozhat-bolee-26-tysyach-ptic-1015121",
-      "summary": "Индийский штат Керала столкнулся с серьезной вспышкой птичьего гриппа. На двух фермах округа Алаппужа зафиксирован опасный вирус, и теперь власти намерены уничтожить более 26 тысяч домашних птиц, чтоб ...",
-      "published_at": "2026-11-19T03:39:00.000Z",
-      "created_at": "2026-11-19 14:20:51",
-      "verdict": "confirmed",
-      "ai_summary": "В Индии уничтожат более 26 тысяч птиц из-за вспышки птичьего гриппа.",
-      "product": null,
-      "series": null,
-      "region": "Керала",
-      "disease": "птичий грипп",
-      "order_no": null,
-      "ai_at": "2026-11-19 14:21:00",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "керала",
       "dup_count": 1
     }
   ]
