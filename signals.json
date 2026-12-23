@@ -1,6 +1,6 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-23T00:20:52.715Z",
+  "generated_at": "2026-12-23T02:20:51.792Z",
   "items": [
     {
       "fingerprint": "54ba83e4bdb80989b764db946a200e2afe21a4e8",
@@ -12,6 +12,29 @@
       "summary": "Североморским межрегиональным управлением Россельхознадзора в Архангельской области в 2026 году был проведен мониторинг сайтов, содержащих предложения по реализации лекарственных препаратов для ветеринарного применения без лицензии и предложения о розничной торговле лекарственными препаратами, реализация которых ограничена или запрещена в соответствии с Федеральным законом от 12.04.2010 № 61-ФЗ «Об обращении лекарственных средств». По состоянию на 17 декабря [&#8230;]",
       "published_at": "2026-12-22T20:09:04Z",
       "created_at": "2026-12-23 00:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "1dcdc567bec522775fe464dbc62aead3611e2ac6",
+      "signal_type": "recall",
+      "matched": "[\"уничтож\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "Более 1 миллиона птиц уничтожено в Нидерландах из-за птичьего гриппа",
+      "url": "https://rossaprimavera.ru/news/19d7b915",
+      "summary": "Власти Нидерландов обнаружили птичий грипп на индюшиной ферме в южной провинции Северный Брабант, в связи с чем было принято решение уничтожить всех находившихся там 18 000 птиц, сообщает 22&#160;декабря о ...",
+      "published_at": "2026-12-22T17:41:00.000Z",
+      "created_at": "2026-12-23 02:20:51",
       "verdict": null,
       "ai_summary": null,
       "product": null,
@@ -2247,15 +2270,7 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Птичий грипп выявлен у молочного скота в 22 штатах США",
-          "url": "https://dairynews.today/kz/news/bird_flu_reaches_dairy_cattle_in_22_us_states_as_officials_seek_vaccines_7796127.html",
-          "source_id": "bing-outbreak-other",
-          "published_at": "2026-11-19T16:00:00.000Z"
-        }
-      ]
+      "dup_count": 1
     }
   ]
 }
