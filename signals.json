@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-22T18:20:53.238Z",
+  "generated_at": "2026-12-23T00:20:52.715Z",
   "items": [
+    {
+      "fingerprint": "54ba83e4bdb80989b764db946a200e2afe21a4e8",
+      "signal_type": "recall",
+      "matched": "[\"запрещен\"]",
+      "source_id": "fsvps-news",
+      "title": "Россельхознадзором в Архангельской области инициирована блокировка на маркетплейсах более 500 карточек ветпрепаратов",
+      "url": "https://fsvps.gov.ru/news/rosselhoznadzorom-v-arhangelskoj-oblasti-inicziirovana-blokirovka-na-marketplejsah-bolee-500-kartochek-vetpreparatov/",
+      "summary": "Североморским межрегиональным управлением Россельхознадзора в Архангельской области в 2026 году был проведен мониторинг сайтов, содержащих предложения по реализации лекарственных препаратов для ветеринарного применения без лицензии и предложения о розничной торговле лекарственными препаратами, реализация которых ограничена или запрещена в соответствии с Федеральным законом от 12.04.2010 № 61-ФЗ «Об обращении лекарственных средств». По состоянию на 17 декабря [&#8230;]",
+      "published_at": "2026-12-22T20:09:04Z",
+      "created_at": "2026-12-23 00:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "5708e9b8cdd491f5b921269b6a01d757af9585a0",
       "signal_type": "outbreak",
@@ -2233,29 +2256,6 @@
           "published_at": "2026-11-19T16:00:00.000Z"
         }
       ]
-    },
-    {
-      "fingerprint": "020773255d12ff54deef523726335123ca88ead8",
-      "signal_type": "outbreak",
-      "matched": "[\"грипп птиц\",\"высокопатогенн\"]",
-      "source_id": "bing-outbreak-other",
-      "title": "Почему низкопатогенный грипп птиц остается угрозой и как минимизировать риски — колонка ...",
-      "url": "https://vetandlife.ru/livestock/pochemu-nizkopatogennyj-gripp-ptic-ostaetsya-ugrozoj-i-kak-minimizirovat-riski-kolonka-vetvracha/",
-      "summary": "Высокопатогенный грипп птиц (ВГП) — главный герой новостных лент, и это заслуженно. Во-первых, он наносит птицеводству максимальный экономический ущерб: ликвидация поголовья и закрытие предприятия на ...",
-      "published_at": "2026-11-19T16:00:00.000Z",
-      "created_at": "2026-11-20 06:20:52",
-      "verdict": null,
-      "ai_summary": null,
-      "product": null,
-      "series": null,
-      "region": null,
-      "disease": null,
-      "order_no": null,
-      "ai_at": null,
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": null,
-      "dup_count": 1
     }
   ]
 }
