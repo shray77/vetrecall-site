@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-23T08:20:53.414Z",
+  "generated_at": "2026-12-23T14:20:52.280Z",
   "items": [
+    {
+      "fingerprint": "61ef81e15af9c00cb2d8e4d59674b65258527cd8",
+      "signal_type": "recall",
+      "matched": "[\"фальсифиц\"]",
+      "source_id": "fsvps-news",
+      "title": "Россельхознадзор выявил несоответствия в мясной продукции 4 российских производителей",
+      "url": "https://fsvps.gov.ru/news/rosselhoznadzor-vyyavil-nesootvetstviya-v-myasnoj-produkczii-4-rossijskih-proizvoditelej/",
+      "summary": "Россельхознадзор в ходе лабораторного мониторинга пищевой продукции выявил несоответствия в продуктах нескольких российских производителей, входящих в реестр экспортеров и реестр Союза. Зафиксированы поставки небезопасных и фальсифицированных товаров. В отношении трех предприятий Россельхознадзором введен режим усиленного лабораторного контроля. Московская область – Обособленное подразделение «Ступино-Останкино» АО «Останкинский мясоперерабатывающий комбинат». В торговой сети в Приморском крае была отобрана проба [&#8230;]",
+      "published_at": "2026-12-23T13:17:12Z",
+      "created_at": "2026-12-23 14:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "54ba83e4bdb80989b764db946a200e2afe21a4e8",
       "signal_type": "recall",
@@ -2247,29 +2270,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "орловская область",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "7de85f6f014aa0a63e34625ed33f72a221002bb1",
-      "signal_type": "recall",
-      "matched": "[\"изъят\"]",
-      "source_id": "fsvps-news",
-      "title": "Россельхознадзором инициировано изъятие неиспользуемого сельхозучастка в Якутии",
-      "url": "https://fsvps.gov.ru/news/rosselhoznadzorom-inicziirovano-izyatie-neispolzuemogo-selhozuchastka-v-yakutii/",
-      "summary": "18 ноября 2026 года Четвертый арбитражный апелляционный суд подтвердил изъятие у собственника Арчахова Ф.М. земельного участка сельскохозяйственного назначения площадью 9,4 тыс. кв. м в границах городского округа «город Якутск». Участок будет продан с публичных торгов. Это уже третий случай изъятия сельхозземель у недобросовестного собственника в Якутии по инициативе Управления Россельхознадзора по Амурской области и Республике [&#8230;]",
-      "published_at": "2026-11-19T19:00:45Z",
-      "created_at": "2026-11-19 22:20:51",
-      "verdict": "probable",
-      "ai_summary": "Россельхознадзором инициировано изъятие неиспользуемого сельхозучастка в Якутии",
-      "product": null,
-      "series": null,
-      "region": "Якутия",
-      "disease": null,
-      "order_no": null,
-      "ai_at": "2026-11-19 22:21:00",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "якутия",
       "dup_count": 1
     }
   ]
