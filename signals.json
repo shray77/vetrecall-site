@@ -1,6 +1,6 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-23T02:20:51.792Z",
+  "generated_at": "2026-12-23T08:20:53.414Z",
   "items": [
     {
       "fingerprint": "54ba83e4bdb80989b764db946a200e2afe21a4e8",
@@ -35,6 +35,29 @@
       "summary": "Власти Нидерландов обнаружили птичий грипп на индюшиной ферме в южной провинции Северный Брабант, в связи с чем было принято решение уничтожить всех находившихся там 18 000 птиц, сообщает 22&#160;декабря о ...",
       "published_at": "2026-12-22T17:41:00.000Z",
       "created_at": "2026-12-23 02:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "c1a1fb9c462855a1fcfb08af266b64bc32b77bdf",
+      "signal_type": "outbreak",
+      "matched": "[\"птичий грипп\"]",
+      "source_id": "bing-outbreak-other",
+      "title": "Кубанская птицефабрика поставила под сомнение диагноз &#171;птичий грипп&#187;",
+      "url": "https://agrotime.info/kubanskaja-pticefabrika-postavila-pod-somnenie-diagnoz-ptichij-gripp/",
+      "summary": "Противоречивые результаты лабораторной диагностики стали причиной обращения руководства птицефабрики &#171;Ахтарская&#187; в федеральные и региональные органы власти. Предприятие добивается проверки обстоятельс ...",
+      "published_at": "2026-12-22T16:01:00.000Z",
+      "created_at": "2026-12-23 08:20:52",
       "verdict": null,
       "ai_summary": null,
       "product": null,
@@ -2247,29 +2270,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": "якутия",
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "f1087cbd7d1cc2fc583ecbb7dc4d8c804beb0dac",
-      "signal_type": "outbreak",
-      "matched": "[\"птичий грипп\"]",
-      "source_id": "bing-outbreak-other",
-      "title": "Птичий грипп выявлен у молочного скота в 22 штатах США",
-      "url": "https://dairynews.today/kz/ru/news/bird_flu_reaches_dairy_cattle_in_22_us_states_as_officials_seek_vaccines_7796127.html",
-      "summary": "После выявления новых случаев заражения в Оклахоме, Орегоне и Индиане число штатов США, где птичий грипп обнаружен у молочного скота, достигло 22. Руководители сельскохозяйственных и ветеринарных ...",
-      "published_at": "2026-11-19T16:00:00.000Z",
-      "created_at": "2026-11-21 16:20:52",
-      "verdict": null,
-      "ai_summary": null,
-      "product": null,
-      "series": null,
-      "region": null,
-      "disease": null,
-      "order_no": null,
-      "ai_at": null,
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": null,
       "dup_count": 1
     }
   ]
