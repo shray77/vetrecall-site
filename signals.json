@@ -1,7 +1,30 @@
 {
   "service": "vetrecall",
-  "generated_at": "2026-12-23T14:20:52.280Z",
+  "generated_at": "2026-12-24T20:20:53.376Z",
   "items": [
+    {
+      "fingerprint": "806891b6da86e9b3b43fcb0b4aece7d3b8e47417",
+      "signal_type": "recall",
+      "matched": "[\"изъят\"]",
+      "source_id": "fsvps-news",
+      "title": "В Томской области по материалам Россельхознадзора судами изъято около 150 га заброшенных сельхозземель",
+      "url": "https://fsvps.gov.ru/news/v-tomskoj-oblasti-po-materialam-rosselhoznadzora-sudami-izyato-okolo-150-ga-zabroshennyh-selhozzemel/",
+      "summary": "С 1 января по 24 декабря 2026 года на основании материалов Сибирского межрегионального управления Россельхознадзора суды Томской области приняли решения об изъятии 13 земельных участков из категории земель сельскохозяйственного назначения общей площадью 148,5 га. Земли длительное время не использовались собственниками по целевому назначению. Изъятые участки расположены на территории Томского и Шегарского районов. Основанием для обращения [&#8230;]",
+      "published_at": "2026-12-24T15:39:01Z",
+      "created_at": "2026-12-24 20:20:51",
+      "verdict": null,
+      "ai_summary": null,
+      "product": null,
+      "series": null,
+      "region": null,
+      "disease": null,
+      "order_no": null,
+      "ai_at": null,
+      "product_norm": null,
+      "series_digits": null,
+      "region_norm": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "61ef81e15af9c00cb2d8e4d59674b65258527cd8",
       "signal_type": "recall",
@@ -2247,29 +2270,6 @@
       "product_norm": null,
       "series_digits": null,
       "region_norm": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "c191de204d8c358c5413e2e375b1ed30073d03af",
-      "signal_type": "recall",
-      "matched": "[\"не соответствует\"]",
-      "source_id": "fsvps-news",
-      "title": "В Орловской области Россельхознадзором выявлено 335 партий пакетированных семян с неполной информацией на упаковке",
-      "url": "https://fsvps.gov.ru/news/v-orlovskoj-oblasti-rosselhoznadzorom-vyyavleno-335-partij-paketirovannyh-semyan-s-nepolnoj-informacziej-na-upakovke/",
-      "summary": "С 12 января по 19 ноября 2026 года сотрудниками Управления Россельхознадзора по Орловской и Курской областям при проведении выездных обследований площадок, реализующих семена овощных культур в Орловской области, выявлено 335 партий семян, информация на таре (упаковке) которых не соответствует требованиям нормативных документов. В частности, в торговой точке ИП Кабановой Н.И. были обнаружены 7 партий семян [&#8230;]",
-      "published_at": "2026-11-19T19:04:13Z",
-      "created_at": "2026-11-19 22:20:51",
-      "verdict": "confirmed",
-      "ai_summary": "В Орловской области выявлено 335 партий семян с неполной информацией на упаковке",
-      "product": null,
-      "series": null,
-      "region": "Орловская область",
-      "disease": null,
-      "order_no": null,
-      "ai_at": "2026-11-19 22:20:56",
-      "product_norm": null,
-      "series_digits": null,
-      "region_norm": "орловская область",
       "dup_count": 1
     }
   ]
